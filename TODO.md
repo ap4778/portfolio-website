@@ -1,10 +1,11 @@
-# TODO: Add Certifications Section to Portfolio
+# TODO: Add Skills Subsection to Portfolio
 
 ## Tasks
-- [x] Add "Certifications" link to navigation menu in index.html
-- [x] Insert Certifications section HTML after Skills section, before Testimonials in index.html
-- [x] Add Certifications section styles to style.css (dark background, pill-shaped cards, color-coded tags, glow effects, hover animations)
-- [x] Ensure responsive layout for Certifications section in style.css
-- [x] Add certifications cards to intersection observer animation in script.js
-- [x] Test the section in browser for visual appeal and responsiveness
-- [x] Ensure compatibility with dark mode toggle
+- [x] Edit index.html to insert the new skills subsection HTML within the Skills section
+- [x] Edit style.css to add CSS rules for the new skills-section styling and responsiveness
+- [ ] Verify the skills are displayed correctly and styling integrates well
+
+## Notes
+- Skills to add: Time management, Leadership, Problem-solving, Photo editor
+- Ensure styling matches the dark theme with blue accents
+- Use consistent hover effects and responsive design
