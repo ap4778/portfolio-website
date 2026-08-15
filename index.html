@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADITYA PRATAP — Full Stack Developer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+
+  <!-- Three.js CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Noise Texture -->
+  <div class="noise"></div>
+
+  <!-- Custom Cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- Three.js Canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ================================================
+       NAVBAR
+  ================================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="logo">AP</div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">🌙</button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu" role="menubar">
+        <li><a href="#home" class="active">HOME</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ================================================
+       HERO
+  ================================================ -->
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <div class="hero-content">
+
+        <h1 class="hero-name">
+          <span>ADITYA</span> <span class="gradient-text">PRATAP</span>
+        </h1>
+        <p class="hero-sub">Full Stack Developer shaping modern web products with elegant interfaces, scalable backends, and a strong focus on performance.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">View My Work <span>→</span></a>
+          <a href="#contact" class="btn-ghost">Get In Touch</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card-3d" id="heroCard">
+          <div class="card-face">
+            <div class="hero-avatar">
+              <img src="img/profile_small_150.jpg" alt="ADITYA PRATAP Profile Photo" />
+            </div>
+            <div class="card-stat-row">
+              <div class="card-stat"><div class="num">12+</div><div class="lbl">Projects</div></div>
+              <div class="card-stat"><div class="num">8+</div><div class="lbl">Roles</div></div>
+              <div class="card-stat"><div class="num">15+</div><div class="lbl">Achievements</div></div>
+            </div>
+            <div class="card-tags">
+              <span>C / C++</span>
+              <span>Python</span>
+              <span>JavaScript</span>
+              <span>Java</span>
+              <span>HTML/CSS</span>
+              <span>DSA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+  </section>
+
+  <!-- ================================================
+       ABOUT
+  ================================================ -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="section-label reveal">About Me</div>
+          <h2 class="section-title reveal" style="margin-bottom: 1.5rem;">Passionate Developer &amp; Student</h2>
+          <p class="reveal" style="font-size: 1.1rem; line-height: 1.8; color: #e2e8f0; margin-bottom: 1.5rem;">I'm a dedicated developer currently pursuing B.Tech in Computer Science &amp; Engineering at SRM University (2024–2028). I'm passionate about creating meaningful digital solutions that combine elegant design with efficient code.</p>
+          <p class="reveal" style="font-size: 1.1rem; line-height: 1.8; color: #e2e8f0; margin-bottom: 2.5rem;">With a strong problem-solving mindset and experience across multiple programming languages, I transform ideas into robust, real-world applications — from desktop tools to web platforms.</p>
+          
+          <div class="about-caption reveal">
+            <div class="name">ADITYA PRATAP</div>
+            <div class="title">Full Stack Developer</div>
+            <div class="loc">📍 Chennai, India · SRM University</div>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <div class="section-label reveal">Technical Skills</div>
+          <div class="skills-grid reveal">
+            <div class="skill-chip">C</div>
+            <div class="skill-chip">C++</div>
+            <div class="skill-chip">Python</div>
+            <div class="skill-chip">JavaScript</div>
+            <div class="skill-chip">Java</div>
+            <div class="skill-chip">HTML / CSS</div>
+            <div class="skill-chip">Data Structures</div>
+            <div class="skill-chip">MySQL</div>
+            <div class="skill-chip">Git / GitHub</div>
+          </div>
+
+          <div class="section-label reveal mt-1-5">Soft Skills</div>
+          <div class="soft-skills reveal">
+            <span class="soft-tag">Leadership</span>
+            <span class="soft-tag">Problem-solving</span>
+            <span class="soft-tag">Time Management</span>
+            <span class="soft-tag">Photo Editing</span>
+            <span class="soft-tag">Team Collaboration</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       EDUCATION
+  ================================================ -->
+  <section id="education" class="education">
+    <div class="container">
+      <div class="section-label reveal">Background</div>
+      <h2 class="section-title reveal">Education</h2>
+      <div class="edu-timeline">
+        <div class="edu-item reveal">
+          <div class="edu-dot">🏫</div>
+          <div class="edu-content">
+            <h3>10th Grade</h3>
+            <p>Mount Litera Zee School</p>
+            <span class="year">Secondary Education</span>
+          </div>
+        </div>
+        <div class="edu-item reveal">
+          <div class="edu-dot">🎓</div>
+          <div class="edu-content">
+            <h3>12th Grade</h3>
+            <p>Patna Doon Public School</p>
+            <span class="year">Higher Secondary Education</span>
+          </div>
+        </div>
+        <div class="edu-item reveal">
+          <div class="edu-dot">💻</div>
+          <div class="edu-content">
+            <h3>B.Tech — Computer Science &amp; Engineering</h3>
+            <p>SRM University</p>
+            <span class="year">2024 – 2028</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       EXPERIENCE
+  ================================================ -->
+  <section id="experience" class="experience">
+    <div class="container">
+      <div class="section-label reveal">Work &amp; Leadership</div>
+      <h2 class="section-title reveal">Experience</h2>
+      <div class="exp-grid">
+
+        <div class="exp-card reveal">
+          <div class="exp-card-head">
+            <div class="exp-org">Namo Labs</div>
+            <span class="exp-badge">Jun 2026 – Aug 2026</span>
+          </div>
+          <div class="exp-role">Web Developer</div>
+          <div class="exp-desc">Developed responsive and user-friendly web interfaces. Worked on website development and feature implementation. Collaborated with the team to improve website functionality and user experience. Fixed bugs and optimized web pages for better performance. Used modern web development technologies to build and improve projects.</div>
+          <div class="exp-tags"><span class="exp-tag">Web Dev</span><span class="exp-tag">Frontend</span><span class="exp-tag">Optimization</span></div>
+        </div>
+
+        <div class="exp-card reveal">
+          <div class="exp-card-head">
+            <div class="exp-org">Codec Technologies India</div>
+            <span class="exp-badge">Oct 2024 – Dec 2024 · Hybrid</span>
+          </div>
+          <div class="exp-role">ui/ux Intern</div>
+          <div class="exp-desc">Contributed to full-stack web development projects involving frontend UI/UX improvements and backend API optimization. Collaborated with cross-functional teams on agile sprints and participated in code reviews.</div>
+          <div class="exp-tags"><span class="exp-tag">ui/ux</span><span class="exp-tag">Full Stack</span><span class="exp-tag">Agile</span></div>
+        </div>
+
+        <div class="exp-card reveal">
+          <div class="exp-card-head">
+            <div class="exp-org">SRM ACM SIGAPP Chapter</div>
+            <span class="exp-badge">Aug 2024 – Present · On-site</span>
+          </div>
+          <div class="exp-role">Member</div>
+          <div class="exp-desc">technical initiatives and organizing workshops on application development. Mentoring junior members and coordinating coding events. Managing chapter projects and fostering a collaborative technical community.</div>
+          <div class="exp-tags"><span class="exp-tag">Leadership</span><span class="exp-tag">Technical Mentoring</span></div>
+        </div>
+
+        <div class="exp-card reveal">
+          <div class="exp-card-head">
+            <div class="exp-org">IEEE TEMS</div>
+            <span class="exp-badge">Sep 2024 – Present · On-site</span>
+          </div>
+          <div class="exp-role">Committee Member</div>
+          <div class="exp-desc">“Secured sponsorships and built strategic partnerships to support IEEE events, driving funding and brand collaborations.”.</div>
+          <div class="exp-tags"><span class="exp-tag">Professional Dev</span><span class="exp-tag">Technical Events</span></div>
+        </div>
+
+        <div class="exp-card reveal">
+          <div class="exp-card-head">
+            <div class="exp-org">Aaruush — SRM's Annual Fest</div>
+            <span class="exp-badge">Jan 2025 – Present · On-site</span>
+          </div>
+          <div class="exp-role">Committee Member</div>
+          <div class="exp-desc">Coordinating large-scale technical and cultural events for SRM's flagship annual techno-management fest. Managing event logistics, team coordination, and participant engagement strategies.</div>
+          <div class="exp-tags"><span class="exp-tag">Event Management</span><span class="exp-tag">Coordination</span></div>
+        </div>
+
+        <div class="exp-card reveal">
+          <div class="exp-card-head">
+            <div class="exp-org">National HR &amp; Women Welfare Org</div>
+            <span class="exp-badge">Nov 2024 – Present · On-site</span>
+          </div>
+          <div class="exp-role">Volunteer Developer</div>
+          <div class="exp-desc">Developing and maintaining digital tools and web solutions for a non-profit focused on human rights and women's welfare. Applying technical skills for social impact.</div>
+          <div class="exp-tags"><span class="exp-tag">Social Impact</span><span class="exp-tag">Volunteering</span><span class="exp-tag">Web Dev</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       PROJECTS
+  ================================================ -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <div class="projects-header">
+        <div>
+          <div class="section-label reveal">Portfolio</div>
+          <h2 class="section-title reveal">My Projects</h2>
+        </div>
+        <a href="https://github.com/ap4778" target="_blank" class="btn-ghost reveal align-end">View All on GitHub →</a>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <img src="img/Screenshot 2026-07-04 105422.png" alt="Myntra Clone Preview" class="proj-img">
+          <div class="proj-num">01</div>
+          <div class="proj-title">Myntra Page Clone</div>
+          <div class="proj-desc">Frontend e-commerce interface clone demonstrating UI/UX design and responsive layout skills with pixel-perfect attention to detail.</div>
+          <div class="proj-stack">
+            <span class="proj-tech tech-html">HTML5</span>
+            <span class="proj-tech tech-css">CSS3</span>
+          </div>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="https://github.com/ap4778/myntra-page" target="_blank" class="proj-link">
+              GitHub <span class="arrow">↗</span>
+            </a>
+            <a href="https://myntra-page-chi.vercel.app" target="_blank" class="proj-link">
+              Live Preview <span class="arrow">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <img src="img/598064747-d57758b8-c2ab-43f7-9e80-3e6c79a89400.png" alt="Generic Medicine Finder Preview" class="proj-img">
+          <div class="proj-num">02</div>
+          <div class="proj-title">Generic Medicine Finder</div>
+          <div class="proj-desc">Java Swing desktop application with MySQL database integration, enabling branded-to-generic medicine search functionality to assist patients.</div>
+          <div class="proj-stack">
+            <span class="proj-tech tech-java">Java</span>
+            <span class="proj-tech tech-mysql">MySQL</span>
+          </div>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="https://github.com/ap4778/Generic-Medicine-Finder" target="_blank" class="proj-link">
+              GitHub <span class="arrow">↗</span>
+            </a>
+            <a href="https://github.com/ap4778/Generic-Medicine-Finder" target="_blank" class="proj-link">
+              Live Preview <span class="arrow">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <img src="img/Screenshot 2026-07-04 110416.png" alt="Spotify Clone Preview" class="proj-img">
+          <div class="proj-num">03</div>
+          <div class="proj-title">Spotify Clone</div>
+          <div class="proj-desc">A responsive music streaming interface clone showcasing modern web design principles, layout techniques, and user experience design.</div>
+          <div class="proj-stack">
+            <span class="proj-tech tech-html">HTML5</span>
+            <span class="proj-tech tech-css">CSS3</span>
+          </div>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="https://github.com/ap4778/spotify-clone" target="_blank" class="proj-link">
+              GitHub <span class="arrow">↗</span>
+            </a>
+            <a href="https://spotify-clone-chi-lyart.vercel.app" target="_blank" class="proj-link">
+              Live Preview <span class="arrow">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <img src="img/Screenshot 2026-07-04 110803.png" alt="Blog Website Preview" class="proj-img">
+          <div class="proj-num">04</div>
+          <div class="proj-title">Blog Website</div>
+          <div class="proj-desc">A fully structured blog website built with HTML and CSS, demonstrating semantic markup, content hierarchy, and responsive web fundamentals.</div>
+          <div class="proj-stack">
+            <span class="proj-tech tech-html">HTML5</span>
+            <span class="proj-tech tech-css">CSS3</span>
+          </div>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="https://github.com/ap4778/blog-website-page-" target="_blank" class="proj-link">
+              GitHub <span class="arrow">↗</span>
+            </a>
+            <a href="https://blog-website-page-nine.vercel.app" target="_blank" class="proj-link">
+              Live Preview <span class="arrow">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <img src="img/Screenshot 2026-07-04 111445.png" alt="Calculator Preview" class="proj-img">
+          <div class="proj-num">05</div>
+          <div class="proj-title">Calculator</div>
+          <div class="proj-desc">A functional calculator application in Java demonstrating object-oriented programming, GUI development, and clean application architecture.</div>
+          <div class="proj-stack">
+            <span class="proj-tech tech-java">Java</span>
+          </div>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="https://github.com/ap4778/calculator" target="_blank" class="proj-link">
+              GitHub <span class="arrow">↗</span>
+            </a>
+            <a href="https://github.com/ap4778/calculator" target="_blank" class="proj-link">
+              Live Preview <span class="arrow">↗</span>
+            </a>
+          </div>
+        </div>
+        <div class="project-card reveal">
+          <img src="img/image.png" alt="Retail Sales Management System Preview" class="proj-img">
+          <div class="proj-num">06</div>
+          <div class="proj-title">RETAIL-SALES-MANAGEMENT-SYSTEM</div>
+          <div class="proj-desc">Retail sales management system with inventory tracking, billing, role-based access and detailed sales reports. Backend implemented in Python (Flask) connected to MySQL for reliable data storage.</div>
+          <div class="proj-stack">
+            <span class="proj-tech">Python</span>
+            <span class="proj-tech tech-mysql">MySQL</span>
+          </div>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="https://github.com/ap4778/RETAIL-SALES-MANAGEMENT-SYSTEM" target="_blank" class="proj-link">
+              GitHub <span class="arrow">↗</span>
+            </a>
+            <a href="https://github.com/ap4778/RETAIL-SALES-MANAGEMENT-SYSTEM" target="_blank" class="proj-link">
+              Live Preview <span class="arrow">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       CERTIFICATIONS
+  ================================================ -->
+  <section id="certifications" class="certifications">
+    <div class="container">
+      <div class="section-label reveal">Credentials</div>
+      <h2 class="section-title reveal">Certifications</h2>
+      <div class="certs-grid">
+
+        <div class="cert-card reveal" data-color="azure">
+          <div class="cert-icon">☁️</div>
+          <div class="cert-title">Oracle Cloud Infrastructure — Generative AI</div>
+          <div class="cert-level">Professional</div>
+          <div class="cert-issuer">Oracle</div>
+        </div>
+
+        <div class="cert-card reveal" data-color="purple">
+          <div class="cert-icon">🌐</div>
+          <div class="cert-title">Complete Web Development Course</div>
+          <div class="cert-level">Full Stack Development</div>
+          <div class="cert-issuer">Udemy</div>
+        </div>
+
+        <div class="cert-card reveal" data-color="emerald">
+          <div class="cert-icon">🧩</div>
+          <div class="cert-title">Fundamentals of Object-Oriented Programming</div>
+          <div class="cert-level">Programming Fundamentals</div>
+          <div class="cert-issuer">NPTEL</div>
+        </div>
+
+        <div class="cert-card reveal" data-color="orange">
+          <div class="cert-icon">☕</div>
+          <div class="cert-title">Programming in Java</div>
+          <div class="cert-level">Core Programming</div>
+          <div class="cert-issuer">NPTEL</div>
+        </div>
+
+        <div class="cert-card reveal" data-color="amber">
+          <div class="cert-icon">🏷️</div>
+          <div class="cert-title">Data Labeling Job Simulation</div>
+          <div class="cert-level">Practical Experience</div>
+          <div class="cert-issuer">Forage Academy</div>
+        </div>
+
+        <div class="cert-card reveal" data-color="rose">
+          <div class="cert-icon">⚡</div>
+          <div class="cert-title">TATVA's Hack Wave 1.0</div>
+          <div class="cert-level">Hackathon — Certificate of Participation</div>
+          <div class="cert-issuer">Unstop</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       CONTACT
+  ================================================ -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="contact-inner reveal">
+        <div class="section-label centered">Let's Connect</div>
+        <h2 class="contact-title">Get In Touch</h2>
+        <p class="contact-sub">Open to internships, collaborations, and interesting projects. Feel free to reach out — I'd love to connect.</p>
+        <div class="contact-links">
+          <a href="mailto:ap4778@srmist.edu.in" class="contact-link">
+            <svg viewBox="0 0 20 20"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg>
+            Email Me
+          </a>
+          <a href="tel:+918862840096" class="contact-link">
+            <svg viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+            +91 88628 40096
+          </a>
+          <a href="https://linkedin.com" target="_blank" class="contact-link">
+            <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://github.com/ap4778" target="_blank" class="contact-link">
+            <svg viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            GitHub
+          </a>
+          <a href="#" class="contact-link">
+            <svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/></svg>
+            Chennai, India
+          </a>
+        </div>
+        <a href="mailto:ap4778@srmist.edu.in" class="btn-primary">Say Hello →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       FOOTER
+  ================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 <span>ADITYA PRATAP</span> · Crafted with precision &amp; passion</p>
+    </div>
+  </footer>
+
+  <!-- Load external JavaScript (centralized) -->
+  <script src="script.js"></script>
+
+</body>
+</html>
